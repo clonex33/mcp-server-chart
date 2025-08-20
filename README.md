@@ -1,6 +1,24 @@
-# Azure-MCP-Server
-Azure MCP Server Python
+# MCP Server Chart
 
-# Watch the Video for Step by Step Configuration
+Run the **@antv/mcp-server-chart** MCP server locally using either **SSE** or **Streamable** transport.
 
-[![Video Title](https://img.youtube.com/vi/_8cf1J-UyVU/0.jpg)](https://www.youtube.com/watch?v=_8cf1J-UyVU)
+---
+
+## 📦 Installation
+
+### Install Globally
+
+```bash
+npm install -g @antv/mcp-server-chart
+```
+
+Run the server with your preferred transport option:
+
+```bash
+# For Streamable transport with custom endpoint
+mcp-server-chart --transport streamable
+```
+
+Then you can access the server at:
+
+- Streamable transport: `http://localhost:1122/mcp`
